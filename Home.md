@@ -1,0 +1,33 @@
+### Wikidata property codes
+
+P937  = work location  
+P1412 = languages spoken, written or signed  
+P127  = owned by  
+P103  = native language  
+P276  = location  
+P159  = headquarters location  
+P140  = religion or worldview  
+P136  = genre  
+P495  = country of origin  
+P17   = country  
+P361  = part of  
+P36   = capital  
+P740  = location of formation  
+P264  = record label  
+P407  = language of work or name  
+P138  = named after  
+P30   = continent  
+P131  = located in the administrative territorial entity  
+P176  = manufacturer  
+P449  = original broadcaster  
+P279  = subclass of  
+P19   = place of birth  
+P101  = field of work  
+P364  = original language of film or TV show  
+P106  = occupation  
+P1376 = capital of  
+P178  = developer  
+P37   = official language  
+P413  = position played on team / speciality  
+P27   = country of citizenship  
+P20   = place of death  
