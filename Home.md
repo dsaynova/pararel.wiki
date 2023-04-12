@@ -1,21 +1,21 @@
 ### Wikidata property codes
 
-P17   = country 
-P19   = place of birth 
+P17   = country  
+P19   = place of birth  
 P20   = place of death  
-P27   = country of citizenship 
-P30   = continent 
+P27   = country of citizenship  
+P30   = continent  
 P36   = capital  
-P37   = official language
-P101  = field of work 
+P37   = official language  
+P101  = field of work  
 P103  = native language  
 P106  = occupation  
 P127  = owned by  
 P131  = located in the administrative territorial entity  
-P136  = genre 
-P138  = named after 
+P136  = genre  
+P138  = named after  
 P140  = religion or worldview  
-P159  = headquarters location 
+P159  = headquarters location  
 P176  = manufacturer  
 P178  = developer  
 P264  = record label  
